@@ -1,6 +1,3 @@
-# ASL Aura Battle
-
-A local, real-time PvP American Sign Language learning game. Two players face off over live video, MediaPipe tracks hands, face, and upper-body pose directly in the browser, and a landmark-based grader scores each sign attempt. Includes a solo **Learn** mode for practicing individual signs at your own pace.
 
 **Stack:** React + Vite + Tailwind (frontend) · Node + Express + Socket.io (backend) · MediaPipe Tasks Vision (hand/face/pose tracking) · WebRTC via `simple-peer` (peer video)
 
